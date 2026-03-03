@@ -4,7 +4,7 @@ Introduction to Cybersecurity: System Failures and Security Strengthening
 Name: Thierry Yvon Jospin Jules
 EDX: Thierry-19
 Location: Knoxville, TN
-Date Recorded:02/21/2026 
+Date Recorded: 03/03/2026 
 
  ## Project Description
 
@@ -24,11 +24,11 @@ This project emphasizes the importance of operational integrity, authentication,
 
 - Technical breakdown of system failure
 - Context and root causes
-- Security design improvements
+- Impact of the Breach( OKTA influence)
 - Lessons for future engineers
 - General advice for building strong system
 
  Full presentation link Here :
-
+https://youtu.be/mSWMGqKWCRs
 https://youtu.be/xTSAjSrfrmY
 
